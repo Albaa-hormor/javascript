@@ -70,7 +70,10 @@ let media = (nota1+nota2+nota3) / 3;
 console.log("Tu primera nota es: " + nota1);
 console.log("Tu segunda nota es: " + nota2);
 console.log("Tu tercera nota es: " + nota3);
-console.log("Tu nombre es: " + nombre + " y tu nota media es: " + media);*/
+console.log("Tu nombre es: " + nombre + " y tu nota media es: " + media);
+
+Ejercicio 7: Ticket de compra. Solicita al usuario un producto, precio y cantidad y muestra
+el producto solicitado, la cantidad y el importe total.
 
 let producto = prompt("Introduce el producto");
 let precio = Number(prompt("introduce el precio"));
@@ -83,6 +86,35 @@ console.log("Producto: " + producto);
 console.log("Precio por unidad " + precio + " €");
 console.log(cantidad + " unidades");
 console.log("Importe total " + total + " €");
+
+Ejercicio 8: caramelos entre la cantidad y se divide
+
+let caramelos = Number(prompt("¿Cuántos caramelos tienes?"));
+let cantidad = Number(prompt("¿Cuántas personas sois?"));
+
+let division = caramelos % cantidad;
+
+console.log("Se reparten " + cantidad + " caramelos" + " y sobran " + division + " caramelos");
+
+Ejercicio 9: Teniendo en caja 200€ pide al usuario tres ventas y una devolución y
+muestra el resultado
+
+let caja = 200;
+console.log("El importe de la caja " + caja);
+let venta1 = Number (prompt("Dime el importe de la primera venta"));
+console.log("La primera venta es: " + venta1);
+console.log("Dinero en caja: " + (caja+=venta1));
+let venta2 = Number (prompt("Dime el importe de la segunda venta"));
+console.log("La segunda venta es: " + venta2);
+console.log("Dinero en caja: " + (caja+=venta2));
+let venta3 = Number (prompt("Dime el importe de la tercera venta"));
+console.log("La segunda venta es: " + venta3);
+console.log("Dinero en caja: " + (caja+=venta3));
+let devolucion = Number(prompt("Dime el importe de la devolución"));
+console.log("El importe de la devolucion es: " + devolucion);
+console.log("Queda en caja " + (caja-=devolucion));*/
+
+
 
 
 
