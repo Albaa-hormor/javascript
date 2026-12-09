@@ -77,7 +77,7 @@ let ciudad2 = Number(prompt("Dime la temperatura de Granada: "));
 console.log("Ejemplo de resultado: ");
 console.log("La temperatura de Córdoba es: " + ciudad1);
 console.log("La temperatura de Granada es: " + ciudad2);
-console.log("La diferencia es:" + Math.abs(ciudad1-ciudad2));*/
+console.log("La diferencia es:" + Math.abs(ciudad1-ciudad2));
 
 let numero1 = Math.floor(Math.random()*6)+1;
 let numero2 = Math.floor(Math.random()*6)+1;
@@ -92,8 +92,46 @@ console.log("Puntuación total: " +(numero1+numero2+numero3));
 console.log("Valor Máximo: " + Math.max(numero1,numero2,numero3));
 console.log("Valor Mínimo: " + Math.min(numero1,numero2,numero3));
 
+Ejercicio 4: pide al usuario dos número y tiene que estar comprendidos los tres números entre los indicados
+
+let numero1 = Number(prompt("Dime un número entero alto"));
+let numero2 = Number(prompt("Dime otro número entero bajo"));
+
+let num1 = Math.floor(Math.random() * (numero1 - numero2 + 1)) + numero2;
+let num2 = Math.floor(Math.random() * (numero1 - numero2 + 1)) + numero2;
+let num3 = Math.floor(Math.random() * (numero1 - numero2 + 1)) + numero2;
+
+console.log ("Ejemplo de resultado");
+console.log("Primer número: " + num1);
+console.log("Segundo número: " + num2);
+console.log("Tercer número: " + num3);
+
+Ejercicio 5: Hay 50 plazas en un autobus, solicita el número de personas, buses necesarios,
+plazas disponibles y plazas libres.
+
+let personas = Number(prompt("Dime el número de personas que asistirá a la excursión"));
+let plazas = 50;
+let autobuses = Math.ceil(personas / plazas);
+let plazatotal = (autobuses * plazas);
+let plazaslibres = (plazatotal - personas);
+
+console.log("Ejemplo de resultado");
+console.log("Personas: " + personas);
+console.log("Autobuses necesarios: " + autobuses);
+console.log("Plazas disponibles: " + plazatotal);
+console.log("Plazas libres: " + plazaslibres);*/
 
 
+let segundos = Number(prompt("Dime una cantidad de segundos enteros no negativos:"));
+
+let minutos = Math.floor(segundos / 60);
+let segundosrestantes = segundos%60;
+let horas = Math.floor(minutos / 60);
+let minutosrestantes = minutos%60;
+
+console.log("Horas: "+ horas);
+console.log("Minutos: " + minutosrestantes);
+console.log("Segundos: " + segundosrestantes);
 
 
 
