@@ -66,7 +66,6 @@ let apellido1 = prompt("Dime tu primer apellido: ");
 
 console.log("Tu usuario es: " + nombre.trim().substring(0, 3).toLowerCase(3).slice() + apellido1.trim().substring(0, 3).toLowerCase(3).slice() )
 
-*/
 
 let frase = prompt("Dime una frase: ");
 let palabra = prompt("Dime que palabra quieres buscar dentre de ella: ");
@@ -76,7 +75,84 @@ console.log(frase.startsWith(palabra));
 console.log(frase.endsWith(palabra));
 
 
+Ejercicio 5
+
+let tarjeta = prompt("Dime el número de tarjeta de 16 dígitos");
+let numerosecreto = "************"+tarjeta.substring(12);
+
+console.log("El número de tarjeta es: " + numerosecreto);
+
+Ejercicio 6
+
+let producto = prompt("Dime un producto: ");
+let categoria = prompt("Dime la categoría: ");
+
+console.log("categoria: " + categoria.substring(0,3).toUpperCase());
+console.log("producto: " + producto.substring(0,3).toUpperCase());
+
+let n1 = Math.floor(Math.random()*10);
+let n2 = Math.floor(Math.random()*10);
+let n3 = Math.floor(Math.random()*10);
+let n4 = Math.floor(Math.random()*10);
+
+console.log(categoria+"-" + producto + "-" + n1+n2+n3+n4);
+
+
+let nombre = "Ana";
+let edad = 25;
+
+console.log(`Hola, me llamo ${nombre} y tengo ${edad} anos`);
+
+Ejercicio 7
+
+let nombre = prompt("Nombre de la persona destinataria: ").trim();
+let tipoflor = prompt("Tipo de flor: ").trim();
+let precio = Number(prompt("Dime el precio de cada flor: "));
+let numero = Number(prompt("Dime el número de flores: "));
+const ENVOLTORIO=2.5
+let preciofinal = (precio*numero+ENVOLTORIO);
+
+console.log(`
+    =================================
+            PEDIDO FLORES
+    =================================
+    Para: ${nombre.toUpperCase()}
+    Tipo de flor: ${tipoflor.charAt(0).toUpperCase()+tipoflor.substring(1).toLowerCase()}
+    Numero de flores: ${numero}
+    Precio por flor: ${precio}€
+    Envoltorio ${ENVOLTORIO}€
+    ----------------------------------
+    Total del pedido ${(numero*precio+ENVOLTORIO).toFixed(2)}€`);
+
+    let nombre = prompt("Nombre de la persona: ");
+    let titulo = prompt("Dime el título del libro: ");
+    let autor = prompt("Dime el nombre del autor: ");
+    let paginas = prompt("Dime el número de páginas: ");
+    let codigo = nombre.trim().substring(0, 3).toUpperCase()+"-"+titulo.trim().substring(0, 3).toUpperCase()+"-"+Math.floor(Math.random()*10)+Math.floor(Math.random()*10)+Math.floor(Math.random()*10);
+    let duracion = 7;
+    let leer = paginas/duracion;
+
+   
+    console.log(`============PRÉSTAMO==================)
+        Lector: ${nombre}
+        Titulo: ${titulo}
+        Autor: ${autor}
+        Número de páginas: ${paginas}
+        Tu código de préstamo es: ${codigo}
+        Duración: ${duracion}
+        Páginas diarias: ${leer}
+        `)
+        
+    console.log(`Tu código de préstamo es:${(nombre.trim().substring(0, 3).toUpperCase())}-${(titulo.trim().substring(0, 3).toUpperCase())}-${Math.floor(Math.random()*10)}${Math.floor(Math.random()*10)}${Math.floor(Math.random()*10)}`);
 
 
 
+let respuesta =confirm("¿Deseas continuar?");
 
+console.log(respuesta);
+console.log(typeof respuesta);*/
+
+let nombre =prompt("Introduce tu nombre");
+let suscripcion = confirm("Deseas recibir informacion");
+
+console.log(typeof suscripcion);

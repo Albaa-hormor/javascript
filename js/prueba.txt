@@ -1,0 +1,27 @@
+/*-----------------------------------
+Nombre: Alba
+Fecha: 10/12/2026
+Módulo: MF0951- Interpretación de componentes software en páginas web
+Unidad: UF1305- Programación con lenguajes de guión en páginas web
+------------------------------------
+Analizamos un archivo:
+Solicita el nombre de un archivo, incluida su extensión.
+Obtén por separado el nombre y la extensión
+Utiliza lastIndexOf() para localizar el último punto, y
+a que el nombre del archivo podría contener varios
+-------------------------------------*/
+
+let archivo = prompt("Dime el nombre de un archivo con su extensión: ");
+let posicion = archivo.lastIndexOf(".");
+let nombre = archivo.substring(0,posicion);
+let extension = archivo.substring(posicion+1);
+
+console.log("Ejemplo de resultado");
+console.log("Archivo: " + nombre);
+console.log("La extensión es: " + extension);
+console.log("Es una imagen JPG: " + extension.endsWith("jpg"));
+console.log("Es una imagen PWG: " + extension.endsWith("pwg"));
+console.log("Es una imagen SVG: " + extension.endsWith("svg"));
+console.log("Es una imagen WEB: " + extension.endsWith("web"));
+
+
