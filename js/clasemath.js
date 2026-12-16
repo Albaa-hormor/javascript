@@ -119,7 +119,9 @@ console.log("Ejemplo de resultado");
 console.log("Personas: " + personas);
 console.log("Autobuses necesarios: " + autobuses);
 console.log("Plazas disponibles: " + plazatotal);
-console.log("Plazas libres: " + plazaslibres);*/
+console.log("Plazas libres: " + plazaslibres);
+
+Ejercicio 6: Calcula los minutos y las horas de los segundos que introduzca el usuario.
 
 
 let segundos = Number(prompt("Dime una cantidad de segundos enteros no negativos:"));
@@ -131,7 +133,7 @@ let minutosrestantes = minutos%60;
 
 console.log("Horas: "+ horas);
 console.log("Minutos: " + minutosrestantes);
-console.log("Segundos: " + segundosrestantes);
+console.log("Segundos: " + segundosrestantes);*/
 
 
 
