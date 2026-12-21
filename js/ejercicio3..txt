@@ -1,0 +1,30 @@
+/*Fecha: 17/12/2026
+Módulo: MF0951 Integración de componentes software en páginas web.
+Unidad: UF1305 Programación con lenguaje de guión en páginas web
+Solicita al usuario diez números enteros. Al finalizar, indica cuántos son positivos, 
+cuantos son negativos y cuántos es igual a cero.
+Calcula también la suma de todos los números introducidos. */
+
+let numero;
+let positivos =0;
+let negativos =0;
+let ceros=0;
+let suma =0;
+
+for (let i=1; i<=10; i++){
+    numero=Number(prompt("Introduce un número entero"));
+
+    if(numero > 0){
+        positivos++;
+    } else if (numero < 0) {
+        negativos++;
+    } else {
+        ceros++;
+    }
+   suma += numero;
+}
+ console.log("Los positivos son: " + positivos);
+ console.log("Los negativos son: " + negativos);
+ console.log("Los ceros son: " + ceros);
+ 
+ console.log("La suma es:" + suma);
